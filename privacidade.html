@@ -7,33 +7,24 @@
     <meta name="description" content="Saiba como protegemos a sua privacidade e os seus dados. Processamento 100% local no seu navegador.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    
+
     <!-- SEO & Localization -->
     <link rel="canonical" href="https://imageoptimizerpro.pt/privacidade.html" />
-    <link rel="alternate" hreflang="pt" href="https://imageoptimizerpro.pt/privacidade.html" />
-    <link rel="alternate" hreflang="en" href="https://imageoptimizerpro.pt/en/privacy.html" />
-    <link rel="alternate" hreflang="x-default" href="https://imageoptimizerpro.pt/privacidade.html" />
 </head>
 <body class="bg-gray-50 min-h-screen flex flex-col font-sans antialiased text-gray-900">
 
     <!-- Header -->
     <header class="bg-white/80 backdrop-blur-md border-b border-gray-100 py-4 sticky top-0 z-50 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-2 group">
+            <a href="./" class="flex items-center gap-2 group">
                 <i class="fa-solid fa-leaf text-brand-primary text-2xl group-hover:rotate-12 transition"></i>
                 <span class="text-xl font-extrabold text-brand-dark tracking-tight">ImageOpti<span class="text-brand-primary">Pro</span></span>
             </a>
             <nav class="hidden md:flex items-center gap-6 font-medium text-sm text-gray-600">
-                <a href="index.html" class="hover:text-brand-primary transition" data-i18n="nav_tools">Ferramentas</a>
-                <a href="blog.html" class="hover:text-brand-primary transition" data-i18n="nav_blog">Blog</a>
-                <a href="sobre.html" class="hover:text-brand-primary transition" data-i18n="nav_about">Sobre N&oacute;s</a>
-                <a href="contactos.html" class="hover:text-brand-primary transition" data-i18n="nav_contact">Contactos</a>
-                <div class="flex items-center gap-2 border-l border-gray-200 pl-6 ml-2">
-                    <button id="lang-btn-pt" class="lang-selector font-bold text-brand-primary transition hover:text-brand-primaryHover" onclick="setLanguage('pt')">PT</button>
-                    <span class="text-gray-300">|</span>
-                    <button id="lang-btn-en" class="lang-selector text-gray-500 transition hover:text-brand-primary" onclick="setLanguage('en')">EN</button>
-                </div>
+                <a href="./" class="hover:text-brand-primary transition">Ferramentas</a>
+                <a href="blog.html" class="hover:text-brand-primary transition">Blog</a>
+                <a href="sobre.html" class="hover:text-brand-primary transition">Sobre N&oacute;s</a>
+                <a href="contactos.html" class="hover:text-brand-primary transition">Contactos</a>
             </nav>
             <button id="mobile-menu-btn" class="md:hidden text-gray-600 focus:outline-none"><i class="fa-solid fa-bars text-xl"></i></button>
         </div>
@@ -41,47 +32,40 @@
 
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 flex-col shadow-lg absolute w-full top-16 left-0 z-40">
-        <a href="index.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_tools">Ferramentas</a>
-        <a href="blog.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_blog">Blog</a>
-        <a href="sobre.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_about">Sobre N&oacute;s</a>
-        <a href="contactos.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_contact">Contactos</a>
-        <a href="privacidade.html" class="px-6 py-4 font-bold text-brand-primary hover:bg-gray-50 border-b border-gray-50" data-i18n="nav_privacy">Privacidade</a>
-        <div class="px-6 py-4 flex items-center gap-4 bg-gray-50">
-            <span class="text-xs text-gray-400 font-semibold uppercase">Idioma:</span>
-            <button id="mobile-lang-pt" class="lang-selector font-bold text-brand-primary" onclick="setLanguage('pt')">PT</button>
-            <div class="w-px h-4 bg-gray-300"></div>
-            <button id="mobile-lang-en" class="lang-selector text-gray-500" onclick="setLanguage('en')">EN</button>
-        </div>
-    </div>
+        <a href="./" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Ferramentas</a>
+        <a href="blog.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Blog</a>
+        <a href="sobre.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Sobre N&oacute;s</a>
+        <a href="contactos.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Contactos</a>
+        <a href="privacidade.html" class="px-6 py-4 font-bold text-brand-primary hover:bg-gray-50 border-b border-gray-50">Privacidade</a></div>
 
     <!-- Main Content -->
     <main class="flex-grow max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
         <article class="prose prose-slate max-w-none bg-white p-8 md:p-12 rounded-2xl border border-gray-100 shadow-sm">
-            <h1 class="text-3xl font-bold text-brand-dark mb-8 border-b pb-4" data-i18n="privacy_title">Pol&iacute;tica de Privacidade</h1>
-            
+            <h1 class="text-3xl font-bold text-brand-dark mb-8 border-b pb-4">Pol&iacute;tica de Privacidade</h1>
+
             <section class="mb-8">
-                <h2 class="text-xl font-semibold text-brand-dark mb-4" data-i18n="privacy_sec1_title">1. Compromisso com a Privacidade</h2>
-                <p class="text-gray-600 leading-relaxed" data-i18n="privacy_sec1_text">
+                <h2 class="text-xl font-semibold text-brand-dark mb-4">1. Compromisso com a Privacidade</h2>
+                <p class="text-gray-600 leading-relaxed">
                     No ImageOptimizerPro, a sua privacidade n&atilde;o &eacute; apenas uma funcionalidade &ndash; &eacute; a base de tudo o que constru&iacute;mos. Ao contr&aacute;rio de outros servi&ccedil;os online, as suas imagens <strong>nunca s&atilde;o enviadas para os nossos servidores</strong>.
                 </p>
             </section>
 
             <section class="mb-8">
-                <h2 class="text-xl font-semibold text-brand-dark mb-4" data-i18n="privacy_sec2_title">2. Processamento Local (Client-Side)</h2>
-                <p class="text-gray-600 leading-relaxed" data-i18n="privacy_sec2_text">
+                <h2 class="text-xl font-semibold text-brand-dark mb-4">2. Processamento Local (Client-Side)</h2>
+                <p class="text-gray-600 leading-relaxed">
                     Toda a compress&atilde;o, convers&atilde;o e remo&ccedil;&atilde;o de metadados ocorre diretamente no seu navegador, utilizando tecnologias modernas de processamento local. Isto significa que os seus ficheiros permanecem no seu dispositivo durante todo o processo.
                 </p>
             </section>
 
             <section class="mb-8">
-                <h2 class="text-xl font-semibold text-brand-dark mb-4" data-i18n="privacy_sec3_title">3. Cookies e Publicidade</h2>
-                <p class="text-gray-600 leading-relaxed" data-i18n="privacy_sec3_text">
+                <h2 class="text-xl font-semibold text-brand-dark mb-4">3. Cookies e Publicidade</h2>
+                <p class="text-gray-600 leading-relaxed">
                     Utilizamos cookies apenas para melhorar a sua experi&ecirc;ncia e, ocasionalmente, para exibir an&uacute;ncios via Google AdSense que nos ajudam a manter a ferramenta gratuita. Pode gerir as suas prefer&ecirc;ncias de cookies no banner inicial ou nas defini&ccedil;&otilde;es do seu navegador.
                 </p>
             </section>
 
             <section class="mb-8 border-t pt-8">
-                <p class="text-sm text-gray-500 italic" data-i18n="privacy_footer">
+                <p class="text-sm text-gray-500 italic">
                     &Uacute;ltima atualiza&ccedil;&atilde;o: Mar&ccedil;o de 2026. ImageOptimizerPro - otimiza&ccedil;&atilde;o Profissional com Privacidade Total.
                 </p>
             </section>
@@ -95,16 +79,14 @@
                 <i class="fa-solid fa-leaf text-brand-primary"></i> <span class="font-bold border-r border-gray-600 pr-2 pb-1 text-white">ImageOptiPro</span> <span>&copy; 2026</span>
             </div>
             <div class="flex gap-4 items-center flex-wrap justify-center">
-                <a href="index.html" class="hover:text-white transition" data-i18n="foot_tools">Ferramentas</a>
-                <a href="blog.html" class="hover:text-white transition" data-i18n="foot_blog">Blog</a>
-                <a href="sobre.html" class="hover:text-white transition" data-i18n="foot_about">Sobre N&oacute;s</a>
-                <a href="contactos.html" class="hover:text-white transition" data-i18n="foot_contact">Contactos</a>
-                <a href="privacidade.html" class="text-white font-bold transition underline underline-offset-4 decoration-brand-primary" data-i18n="nav_privacy">Privacidade</a>
+                <a href="./" class="hover:text-white transition">Ferramentas</a>
+                <a href="blog.html" class="hover:text-white transition">Blog</a>
+                <a href="sobre.html" class="hover:text-white transition">Sobre N&oacute;s</a>
+                <a href="contactos.html" class="hover:text-white transition">Contactos</a>
+                <a href="privacidade.html" class="text-white font-bold transition underline underline-offset-4 decoration-brand-primary">Privacidade</a>
             </div>
         </div>
     </footer>
-
-    <script src="i18n.js"></script>
     <script>
         // Mobile Menu Logic
         document.addEventListener('DOMContentLoaded', () => {

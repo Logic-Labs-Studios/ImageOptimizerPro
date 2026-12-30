@@ -1,6 +1,7 @@
 User-agent: *
 # Proteção de pastas internas e rascunhos
 Disallow: /.agent/
+Disallow: /_archive/
 Disallow: /scripts/
 Disallow: /server.js
 Disallow: /blog_draft_en.txt

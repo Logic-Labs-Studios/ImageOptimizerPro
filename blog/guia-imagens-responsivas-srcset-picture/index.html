@@ -1,22 +1,19 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Imagens Responsivas: O Guia Definitivo do srcset e picture | ImageOptimizerPro</title>
     <meta name="description" content="Aprenda a otimizar a performance do seu site servindo as imagens com o tamanho certo para o ecrã do utilizador usando as tags HTML srcset e picture.">
-    
+
     <!-- Canonical Tag -->
     <link rel="canonical" href="https://imageoptimizerpro.pt/blog/guia-imagens-responsivas-srcset-picture/">
-    
-    <!-- Article ID for i18n -->
-    <meta name="article-id" content="artigo-30">
-    
+
     <!-- Preconnect & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- CSS & Icons -->
     <script src="https://cdn.tailwindcss.com/3.4.3"></script>
     <script>
@@ -40,7 +37,6 @@
         }
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../../css/style.css">
     <style>
         /* Custom syntax highlighting for code blocks */
         .prose pre { background-color: #0f172a; color: #f8fafc; border-radius: 0.75rem; border: 1px solid #1e293b; overflow-x: auto; padding: 1.5rem; margin-top: 1.5rem; margin-bottom: 1.5rem; }
@@ -64,12 +60,8 @@
             </a>
 
             <div class="hidden md:flex items-center gap-8">
-                <a href="../../" data-i18n="nav_home" class="text-gray-600 hover:text-brand-primary font-medium transition-colors">Início</a>
-                <a href="../../blog.html" data-i18n="nav_blog" class="text-brand-primary font-semibold">Blog</a>
-                <div class="flex items-center gap-2 bg-gray-50 p-1 rounded-lg border border-gray-100">
-                    <button onclick="setLanguage('pt')" id="lang-pt" class="px-3 py-1 rounded-md text-sm font-medium transition-all">PT</button>
-                    <button onclick="setLanguage('en')" id="lang-en" class="px-3 py-1 rounded-md text-sm font-medium transition-all">EN</button>
-                </div>
+                <a href="../../" class="text-gray-600 hover:text-brand-primary font-medium transition-colors">Início</a>
+                <a href="../../blog.html" class="text-brand-primary font-semibold">Blog</a>
             </div>
         </nav>
     </header>
@@ -78,23 +70,23 @@
         <article class="container mx-auto px-4 max-w-4xl">
             <!-- Breadcrumbs -->
             <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8 overflow-x-auto whitespace-nowrap">
-                <a href="../../" data-i18n="nav_home" class="hover:text-emerald-600">Início</a>
+                <a href="../../" class="hover:text-emerald-600">Início</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <a href="../../blog.html" data-i18n="nav_blog" class="hover:text-emerald-600">Blog</a>
+                <a href="../../blog.html" class="hover:text-emerald-600">Blog</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <span data-i18n="blog_a30_title" class="text-gray-900 font-medium whitespace-normal">Imagens Responsivas: O Guia Definitivo do srcset e picture</span>
+                <span class="text-gray-900 font-medium whitespace-normal">Imagens Responsivas: O Guia Definitivo do srcset e picture</span>
             </nav>
 
             <!-- Article Header -->
             <header class="mb-12">
-                <h1 data-i18n="blog_a30_title" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
                     Imagens Responsivas: O Guia Definitivo do srcset e picture
                 </h1>
-                
+
                 <div class="flex items-center gap-6 text-gray-500 text-sm">
                     <span class="flex items-center gap-2"><i class="far fa-calendar"></i> 03 Mai, 2026</span>
-                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 8 min read</span>
-                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Editorial Team</span>
+                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 8 min de leitura</span>
+                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Equipa editorial</span>
                 </div>
             </header>
 
@@ -105,12 +97,12 @@
                 </div>
                 <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
                     <div class="text-center md:text-left">
-                        <h2 data-i18n="blog_a30_cta_title" class="text-2xl font-bold text-white mb-2 leading-tight">Precisa de Múltiplos Tamanhos da Mesma Foto?</h2>
-                        <p data-i18n="blog_a30_cta_desc" class="text-emerald-50 opacity-90 text-lg">Use o ImageOptimizerPro para converter, redimensionar e otimizar as suas imagens em segundos.</p>
+                        <h2 class="text-2xl font-bold text-white mb-2 leading-tight">Precisa de Múltiplos Tamanhos da Mesma Foto?</h2>
+                        <p class="text-emerald-50 opacity-90 text-lg">Use o ImageOptimizerPro para converter, redimensionar e otimizar as suas imagens em segundos.</p>
                     </div>
                     <a href="../../" class="bg-white text-emerald-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-emerald-50 active:scale-95 transition-all shadow-lg flex items-center gap-3">
                         <i class="fas fa-bolt"></i>
-                        <span data-i18n="tool_compress_now">Comprimir agora</span>
+                        <span>Comprimir agora</span>
                     </a>
                 </div>
             </div>
@@ -124,19 +116,27 @@
                     <i class="fas fa-exchange-alt text-2xl text-gray-400 mx-2"></i>
                     <i class="fas fa-laptop text-6xl text-blue-400 ml-4"></i>
                 </div>
-                <img src="../../images/blog/responsive-images.png" onerror="this.style.display='none'" alt="Imagens Responsivas" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 z-20 opacity-80 mix-blend-overlay">
+                <img src="../../images/blog/core-web-vitals.png" onerror="this.style.display='none'" alt="Imagens Responsivas" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 z-20 opacity-80 mix-blend-overlay">
             </div>
 
             <!-- Content Area -->
-            <div id="article-content" data-i18n="blog_a30_body" class="prose prose-emerald lg:prose-xl max-w-none text-gray-700">
-                <!-- Content will be injected by i18n.js -->
-            </div>
+            <div id="article-content" class="prose prose-emerald lg:prose-xl max-w-none text-gray-700"><h2>O Que São Imagens Responsivas?</h2><p>Na era do design responsivo, usar a mesma imagem para um telemóvel e para um monitor 4K é um erro grave de performance. Se enviar uma imagem de 2000px de largura para um telemóvel que só tem 400px de ecrã, o navegador ainda terá de descarregar e processar todos os píxeis desnecessários, resultando num LCP (Largest Contentful Paint) muito lento e num desperdício de dados móveis.</p><h2>A Solução: O Atributo srcset</h2><p>O <code>srcset</code> permite-lhe fornecer uma lista de ficheiros de imagem e as suas respetivas larguras intrínsecas ao navegador. Assim, o navegador pode decidir inteligentemente qual a melhor imagem a descarregar com base na densidade de píxeis do dispositivo (1x, 2x, etc.) e na largura do ecrã.</p><pre><code>&lt;img src="imagem-fallback.jpg"
+     srcset="imagem-400w.jpg 400w,
+             imagem-800w.jpg 800w,
+             imagem-1200w.jpg 1200w"
+     sizes="(max-width: 600px) 100vw,
+            50vw"
+     alt="Exemplo de Imagem Responsiva"&gt;</code></pre><h2>O Atributo sizes: Dando Contexto ao Navegador</h2><p>Enquanto o <code>srcset</code> diz ao navegador as imagens disponíveis, o <code>sizes</code> diz qual será o tamanho da imagem no ecrã (layout) antes mesmo de a descarregar. No exemplo acima, dizemos que para ecrãs menores que 600px, a imagem ocupará 100% da largura (<code>100vw</code>). Para ecrãs maiores, ocupará 50% (<code>50vw</code>). Com esta informação, o navegador calcula qual a imagem do <code>srcset</code> mais adequada e descarrega apenas essa.</p><h2>A Tag &lt;picture&gt;: Art Direction (Direção de Arte)</h2><p>O <code>srcset</code> é excelente para servir o <strong>mesmo conteúdo</strong> em resoluções diferentes (Resolution Switching). Mas e se quiser servir uma <strong>imagem completamente diferente</strong> (por exemplo, uma versão cortada) para telemóveis? É aqui que entra a tag <code>&lt;picture&gt;</code> e a 'Art Direction'.</p><pre><code>&lt;picture&gt;
+  &lt;source media="(min-width: 800px)" srcset="banner-desktop.jpg"&gt;
+  &lt;source media="(min-width: 400px)" srcset="banner-tablet.jpg"&gt;
+  &lt;img src="banner-mobile.jpg" alt="Banner Principal">&gt;
+&lt;/picture&gt;</code></pre></div>
 
             <!-- Share Box -->
             <div class="mt-20 p-8 md:p-12 bg-white border border-gray-100 rounded-[2rem] shadow-lg">
                 <div class="text-center mb-8">
-                    <h3 data-i18n="share_title" class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h3>
-                    <p data-i18n="share_subtitle" class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h2>
+                    <p class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-4" id="share-buttons">
                     <!-- Facebook -->
@@ -157,7 +157,7 @@
                     <!-- Copy Link -->
                     <button onclick="copyLink(this)" id="copy-link-btn" class="flex items-center gap-3 px-6 py-3 bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold rounded-xl hover:bg-emerald-100 active:scale-95 transition-all">
                         <i class="fas fa-link text-lg"></i>
-                        <span data-i18n="share_copy_link">Copiar link</span>
+                        <span>Copiar link</span>
                     </button>
                 </div>
             </div>
@@ -169,21 +169,13 @@
                     window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank');
                 }
                 function shareByEmail() {
-                    const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                    const body = (translations && translations[lang] && translations[lang]['share_email_body'])
-                        ? translations[lang]['share_email_body']
-                        : (lang === 'en' ? 'I found this article and thought you might like it:\n\n' : 'Encontrei este artigo e achei que podias gostar:\n\n');
+                    const body = 'Encontrei este artigo e achei que podias gostar:\n\n';
                     window.location.href = 'mailto:?subject=' + encodeURIComponent(document.title) + '&body=' + encodeURIComponent(body + window.location.href);
                 }
                 function copyLink(btn) {
                     navigator.clipboard.writeText(window.location.href).then(() => {
-                        const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                        const copiedText = (translations && translations[lang] && translations[lang]['share_copied'])
-                            ? translations[lang]['share_copied']
-                            : (lang === 'en' ? 'Copied!' : 'Copiado!');
-                        const copyText = (translations && translations[lang] && translations[lang]['share_copy_link'])
-                            ? translations[lang]['share_copy_link']
-                            : (lang === 'en' ? 'Copy link' : 'Copiar link');
+                        const copiedText = 'Copiado!';
+                        const copyText = 'Copiar link';
                         const span = btn.querySelector('span');
                         const icon = btn.querySelector('i');
                         span.textContent = copiedText;
@@ -203,16 +195,5 @@
     </main>
 
     <!-- Scripts -->
-    <script src="../../i18n.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            if (typeof applyTranslations === 'function') {
-                applyTranslations();
-                if (typeof updateBlogSchema === 'function') {
-                    updateBlogSchema('artigo-30');
-                }
-            }
-        });
-    </script>
 </body>
 </html>

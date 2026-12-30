@@ -4,23 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#10B981">
-    
+
     <!-- Meta Tags SEO -->
     <title>Blog - ImageOptimizerPro: Dicas de SEO e Otimização de Imagens</title>
     <meta name="description" content="Aprenda tudo sobre otimização de imagens, SEO, formatos avançados como WebP e AVIF, redimensionamento para redes sociais e privacidade com metadados EXIF.">
     <meta name="keywords" content="blog seo, dicas otimização de imagem, compressor de imagens online, formato webp, formato jpeg, conversão de formato de imagem, redimensionar fotos online, apagar dados exif online">
-    
+
     <!-- SEO Avançado -->
     <link rel="canonical" href="https://imageoptimizerpro.pt/blog.html" />
-    <link rel="alternate" hreflang="pt" href="https://imageoptimizerpro.pt/blog.html" />
-    <link rel="alternate" hreflang="en" href="https://imageoptimizerpro.pt/blog.html?lang=en" />
-    <link rel="alternate" hreflang="x-default" href="https://imageoptimizerpro.pt/blog.html" />
 
     <!-- Schema Dinâmico (Será preenchido pelo script) -->
-    <script type="application/ld+json" id="blog-schema"></script>
-    
+
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍃</text></svg>">
-    
+
     <!-- Tailwind CSS (CDN para este projeto) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -41,15 +37,12 @@
             }
         }
     </script>
-    
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
+
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- i18n Sistema de Tradução -->
-    <script src="i18n.js" defer></script>
     <style>
         body { font-family: 'Inter', sans-serif; background-color: #F9FAFB; color: #1E293B; }
         .article-content h1 { font-size: 2.25rem; font-weight: 800; color: #0F172A; margin-bottom: 1.5rem; line-height: 1.2; }
@@ -64,20 +57,15 @@
     <!-- Header -->
     <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
-            <a href="index.html" class="flex items-center gap-2 group hover:opacity-80 transition cursor-pointer">
+            <a href="./" class="flex items-center gap-2 group hover:opacity-80 transition cursor-pointer">
                 <i class="fa-solid fa-leaf text-brand-primary text-2xl group-hover:rotate-12 transition-transform"></i>
                 <span class="font-bold text-xl tracking-tight text-brand-dark">ImageOpti<span class="text-brand-primary">Pro</span></span>
             </a>
             <nav class="hidden md:flex items-center gap-6 font-medium text-sm text-gray-600">
-                <a href="index.html" class="hover:text-brand-primary transition" data-i18n="nav_home">In&iacute;cio</a>
-                <a href="blog.html" class="text-brand-primary font-bold transition" data-i18n="nav_blog">Blog</a>
-                <a href="index.html#faq" class="hover:text-brand-primary transition" data-i18n="nav_faq">FAQ</a>
-                <a href="privacidade.html" class="hover:text-brand-primary transition" data-i18n="nav_privacy">Privacidade</a>
-                <div class="flex items-center gap-2 border-l border-gray-200 pl-6 ml-2">
-                    <button id="lang-btn-pt" class="lang-selector font-bold text-brand-primary transition hover:text-brand-primaryHover" onclick="setLanguage('pt')">PT</button>
-                    <span class="text-gray-300">|</span>
-                    <button id="lang-btn-en" class="lang-selector text-gray-500 transition hover:text-brand-primary" onclick="setLanguage('en')">EN</button>
-                </div>
+                <a href="./" class="hover:text-brand-primary transition">In&iacute;cio</a>
+                <a href="blog.html" class="text-brand-primary font-bold transition">Blog</a>
+                <a href="./#faq" class="hover:text-brand-primary transition">FAQ</a>
+                <a href="privacidade.html" class="hover:text-brand-primary transition">Privacidade</a>
             </nav>
             <button id="mobile-menu-btn" class="md:hidden text-gray-600 focus:outline-none"><i class="fa-solid fa-bars text-xl"></i></button>
         </div>
@@ -85,43 +73,36 @@
 
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 flex-col shadow-lg absolute w-full top-16 left-0 z-40">
-        <a href="index.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_tools">Ferramentas</a>
-        <a href="blog.html" class="px-6 py-4 font-bold text-brand-primary hover:bg-gray-50 border-b border-gray-50" data-i18n="nav_blog">Blog</a>
-        <a href="sobre.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_about">Sobre Nós</a>
-        <a href="contactos.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_contact">Contactos</a>
-        <a href="privacidade.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium" data-i18n="nav_privacy">Privacidade</a>
-        <div class="px-6 py-4 flex items-center gap-4 bg-gray-50">
-            <span class="text-xs text-gray-400 font-semibold uppercase">Idioma:</span>
-            <button id="mobile-lang-pt" class="lang-selector font-bold text-brand-primary" onclick="setLanguage('pt')">PT</button>
-            <div class="w-px h-4 bg-gray-300"></div>
-            <button id="mobile-lang-en" class="lang-selector text-gray-500" onclick="setLanguage('en')">EN</button>
-        </div>
-    </div>
+        <a href="./" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Ferramentas</a>
+        <a href="blog.html" class="px-6 py-4 font-bold text-brand-primary hover:bg-gray-50 border-b border-gray-50">Blog</a>
+        <a href="sobre.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Sobre Nós</a>
+        <a href="contactos.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Contactos</a>
+        <a href="privacidade.html" class="px-6 py-4 text-gray-600 hover:bg-gray-50 border-b border-gray-50 font-medium">Privacidade</a></div>
 
     <!-- Main Content -->
     <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 w-full flex flex-col lg:flex-row gap-8 justify-center">
-        
+
         <!-- Left Column -->
         <div class="w-full max-w-5xl mx-auto">
-            
+
             <!-- Blog Index Grid -->
             <section id="blog-grid" class="block">
                 <div class="text-center mb-12">
-                    <h1 class="text-4xl md:text-5xl font-extrabold text-brand-dark mb-4 tracking-tight" data-i18n="blog_index_title">Blog & Recursos</h1>
-                    <p class="text-lg text-gray-500 max-w-2xl mx-auto" data-i18n="blog_index_desc">Dicas essenciais sobre SEO, velocidade de carregamento e privacidade digital para profissionais.</p>
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-brand-dark mb-4 tracking-tight">Blog & Recursos</h1>
+                    <p class="text-lg text-gray-500 max-w-2xl mx-auto">Dicas essenciais sobre SEO, velocidade de carregamento e privacidade digital para profissionais.</p>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    
+
                     <!-- Artigo 35 Card -->
                     <a href="blog/vendas-ecommerce-otimizacao-imagens/" class="group bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 block cursor-pointer">
                         <div class="w-full aspect-[4/3] bg-gray-200 relative overflow-hidden">
                             <img src="images/blog/ecommerce-optimization.png" alt="Otimização de Imagens para E-commerce" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card35_title">Vendas em Alta: O Guia de Otimização de Imagens para E-commerce (Shopify, WooCommerce e Etsy)</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card35_desc">Descubra como transformar as fotos dos seus produtos numa máquina de vendas imparável.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Vendas em Alta: O Guia de Otimização de Imagens para E-commerce (Shopify, WooCommerce e Etsy)</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Descubra como transformar as fotos dos seus produtos numa máquina de vendas imparável.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -131,9 +112,9 @@
                             <img src="images/blog/wordpress-optimization.png" alt="Otimização de Imagens no WordPress Sem Plugins" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card33_title">Como Otimizar Imagens no WordPress Sem Plugins (Código Puro)</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card33_desc">Aprenda a otimizar imagens nativamente no WordPress sem depender de plugins pesados.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Como Otimizar Imagens no WordPress Sem Plugins (Código Puro)</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a otimizar imagens nativamente no WordPress sem depender de plugins pesados.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -143,9 +124,9 @@
                             <img src="images/blog/ecommerce.png" alt="Otimização de Imagens no E-commerce" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card31_title">O Impacto Oculto das Imagens no E-commerce</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card31_desc">Descubra como o tamanho das imagens afeta as conversões na sua loja online.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">O Impacto Oculto das Imagens no E-commerce</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Descubra como o tamanho das imagens afeta as conversões na sua loja online.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -158,12 +139,12 @@
                                 <i class="fas fa-mobile-alt text-2xl text-emerald-400 mr-2"></i>
                                 <i class="fas fa-laptop text-4xl text-blue-400"></i>
                             </div>
-                            <img src="images/blog/responsive-images.png" onerror="this.style.display='none'" alt="Imagens Responsivas" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 z-20 opacity-80 mix-blend-overlay">
+                            <img src="images/blog/core-web-vitals.png" onerror="this.style.display='none'" alt="Imagens Responsivas" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 z-20 opacity-80 mix-blend-overlay">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card30_title">Imagens Responsivas: O Guia Definitivo do srcset e picture</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card30_desc">Aprenda a otimizar a performance do seu site servindo as imagens com o tamanho certo para o ecrã do utilizador usando as tags HTML srcset e picture.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Imagens Responsivas: O Guia Definitivo do srcset e picture</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a otimizar a performance do seu site servindo as imagens com o tamanho certo para o ecrã do utilizador usando as tags HTML srcset e picture.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
                     <!-- Artigo 29 Card -->
@@ -172,9 +153,9 @@
                             <img src="images/blog/reduzir-email.png" alt="Reduzir tamanho imagem email" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card29_title">Como Reduzir o Tamanho de Imagens para Enviar por Email</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card29_desc">Aprenda a comprimir fotos pesadas para enviar por email no Gmail ou Outlook.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Como Reduzir o Tamanho de Imagens para Enviar por Email</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a comprimir fotos pesadas para enviar por email no Gmail ou Outlook.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -184,9 +165,9 @@
                             <img src="images/blog/google-discover-optimization.png" alt="Otimização Imagens Google Discover" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card23_title">Otimização de Imagens para o Google Discover: Como aparecer na vitrine do Google</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card23_desc">Descubra como configurar as suas imagens para o Google Discover. O guia definitivo sobre 1200px, rácio 16:9 e o impacto no tráfego orgânico.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Otimização de Imagens para o Google Discover: Como aparecer na vitrine do Google</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Descubra como configurar as suas imagens para o Google Discover. O guia definitivo sobre 1200px, rácio 16:9 e o impacto no tráfego orgânico.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -196,9 +177,9 @@
                             <img src="images/blog/comprimir-100kb.png" alt="Comprimir Imagem para 100KB Online" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card22_title">Comprimir Imagem para 100KB Online (Sem Perder Qualidade)</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card22_desc">Guia prático para reduzir imagens para menos de 100KB. Aprenda a comprimir sem pixelizar usando WebP e compressão inteligente.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Comprimir Imagem para 100KB Online</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Guia prático para reduzir imagens para menos de 100KB. Aprenda a comprimir sem pixelizar usando WebP e compressão inteligente.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -208,9 +189,9 @@
                             <img src="images/blog/nitidez-redes-sociais.png" alt="Social Media Image Optimization Instagram TikTok" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card21_title">O Segredo da Nitidez: Como Preparar Imagens para Instagram e TikTok</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card21_desc">Aprenda a otimizar as suas fotos para Instagram e TikTok sem perder qualidade. Guia sobre compressão, 4:5, 9:16 e nitidez.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">O Segredo da Nitidez: Como Preparar Imagens para Instagram e TikTok</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a otimizar as suas fotos para Instagram e TikTok com perda mínima de qualidade. Guia sobre compressão, 4:5, 9:16 e nitidez.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -220,9 +201,9 @@
                             <img src="images/blog/benagil.png" alt="Benagil Caves Travel Photo Optimization" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card20_title">Grutas de Benagil: Como Otimizar Fotos de Viagem para Carregamento Rápido</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card20_desc">Aprenda a capturar e otimizar as suas fotos das Grutas de Benagil sem perder qualidade, garantindo que o seu blog de viagens carrega em tempo recorde.</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Grutas de Benagil: Como Otimizar Fotos de Viagem para Carregamento Rápido</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a capturar e otimizar as suas fotos das Grutas de Benagil com perda mínima de qualidade, para o seu blog de viagens carregar mais depressa.</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -232,9 +213,9 @@
                             <img src="images/blog/ecommerce.png" alt="Ecommerce Optimization Vinted OLX" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card19_title">Vinted, OLX e Amazon: Otimização de Fotos</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card19_desc">Como preparar as suas imagens para vender mais rápido nestas plataformas...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Vinted, OLX e Amazon: Otimização de Fotos</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Como preparar as suas imagens para vender mais rápido nestas plataformas...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -244,9 +225,9 @@
                             <img src="images/blog/core-web-vitals.png" alt="Core Web Vitals Guide" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card18_title">Guia Core Web Vitals</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card18_desc">Como a Otimização de Imagens Resolve o LCP e o CLS...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Guia Core Web Vitals</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Como a Otimização de Imagens Resolve o LCP e o CLS...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -256,9 +237,9 @@
                             <img src="images/blog/color-palette.png" alt="Color Palette Extraction" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card17_title">Extrair Paleta de Cores de Fotos</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card17_desc">Aprenda a transformar fotos em paletas de cores profissionais...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Extrair Paleta de Cores de Fotos</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a transformar fotos em paletas de cores profissionais...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -268,9 +249,9 @@
                             <img src="images/blog/social-sizes.png" alt="Social Media Sizes" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card16_title">Guia de Tamanhos para Redes Sociais 2026</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card16_desc">Guia 2026 com dimensões atualizadas para Instagram, Facebook...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Guia de Tamanhos para Redes Sociais 2026</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Guia 2026 com dimensões atualizadas para Instagram, Facebook...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -280,9 +261,9 @@
                             <img src="images/blog/lcp.png" alt="Core Web Vitals LCP" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card15_title">Dominar o LCP com Otimização de Imagem</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card15_desc">Saiba como dominar a métrica LCP otimizando imagens...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Dominar o LCP com Otimização de Imagem</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Saiba como dominar a métrica LCP otimizando imagens...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -292,9 +273,9 @@
                             <img src="images/blog/metadata-seo.png" alt="Metadata SEO" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card14_title">Alt Text e Metadados para SEO</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card14_desc">As imagens não são apenas visuais; elas são dados...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Alt Text e Metadados para SEO</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">As imagens não são apenas visuais; elas são dados...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -304,9 +285,9 @@
                             <img src="images/blog/lazy-loading.png" alt="Lazy Loading" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card13_title">Lazy Loading e Performance</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card13_desc">Aprenda a técnica de carregamento diferido que acelera o seu site...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Lazy Loading e Performance</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a técnica de carregamento diferido que acelera o seu site...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -316,9 +297,9 @@
                             <img src="images/blog/png-svg.png" alt="PNG vs SVG" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card12_title">PNG vs SVG: Logos e Ícones</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card12_desc">Descubra a diferença entre imagens de píxeis e vetores...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">PNG vs SVG: Logos e Ícones</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Descubra a diferença entre imagens de píxeis e vetores...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -328,9 +309,9 @@
                             <img src="images/blog/aspect-ratio.png" alt="Aspect Ratio" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card11_title">Aspect Ratio no Design Responsivo</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card11_desc">Entenda como as proporções das suas imagens afetam a experiência do utilizador...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Aspect Ratio no Design Responsivo</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Entenda como as proporções das suas imagens afetam a experiência do utilizador...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -340,9 +321,9 @@
                             <img src="images/blog/webp-jpeg.png" alt="WebP vs JPEG" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card10_title">WebP vs JPEG: O Confronto Final</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card10_desc">Confrontamos o formato clássico com o padrão moderno...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">WebP vs JPEG: O Confronto Final</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Confrontamos o formato clássico com o padrão moderno...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -352,9 +333,9 @@
                             <img src="images/blog/heic.png" alt="HEIC iPhone" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card9_title">Converter HEIC no Windows e Android</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card9_desc">O formato HEIC é excelente para poupar espaço no iPhone...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Converter HEIC no Windows e Android</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">O formato HEIC é excelente para poupar espaço no iPhone...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -364,9 +345,9 @@
                             <img src="images/blog/ecommerce.png" alt="Ecommerce Optimization" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card8_title">Otimização para Shopify e WooCommerce</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card8_desc">Aprenda a otimizar as fotos dos seus produtos...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Otimização para Shopify e WooCommerce</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Aprenda a otimizar as fotos dos seus produtos...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -376,9 +357,9 @@
                             <img src="images/blog/lossy-lossless.png" alt="Lossy vs Lossless" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card7_title">Compressão Lossy vs Lossless</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card7_desc">Saiba quando utilizar cada tipo de compressão...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Compressão Lossy vs Lossless</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Saiba quando utilizar cada tipo de compressão...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -388,9 +369,9 @@
                             <img src="images/blog/exif.png" alt="EXIF Privacy" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card6_title">EXIF: Privacidade e Localização</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card6_desc">Entenda os riscos dos metadados escondidos nas suas fotos...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">EXIF: Privacidade e Localização</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Entenda os riscos dos metadados escondidos nas suas fotos...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -400,9 +381,9 @@
                             <img src="images/blog/avif.png" alt="AVIF Format" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card5_title">O Futuro das Imagens: Formato AVIF</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card5_desc">Descubra o AVIF, o formato de imagem que está a revolucionar a performance web...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">O Futuro das Imagens: Formato AVIF</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Descubra o AVIF, o formato de imagem que está a revolucionar a performance web...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -412,9 +393,9 @@
                             <img src="images/blog/privacy.png" alt="Image Privacy Protection" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card4_title">Privacidade Online: Porque Deve Remover os Dados EXIF das suas Fotos</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card4_desc">Sempre que tira uma fotografia com o telemóvel, a câmara guarda metadados invisíveis a olho nu. Estes dados, conhecidos como metadados EXIF, incluem a marca do dispositivo, a hora exata da captura...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Privacidade Online: Porque Deve Remover os Dados EXIF das suas Fotos</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Sempre que tira uma fotografia com o telemóvel, a câmara guarda metadados invisíveis a olho nu. Estes dados, conhecidos como metadados EXIF, incluem a marca do dispositivo, a hora exata da captura...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -424,9 +405,9 @@
                             <img src="images/blog/resizing.png" alt="Image Resizing Guide" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card3_title">O Guia Prático para Redimensionar Imagens para Redes Sociais e Impressão</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card3_desc">Cada plataforma digital tem as suas próprias regras. Fazer o upload de uma imagem com o tamanho errado resulta num recorte automático desastroso ou numa compressão que destrói a nitidez...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">O Guia Prático para Redimensionar Imagens para Redes Sociais e Impressão</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Cada plataforma digital tem as suas próprias regras. Fazer o upload de uma imagem com o tamanho errado resulta num recorte automático desastroso ou numa compressão que destrói a nitidez...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -436,9 +417,9 @@
                             <img src="images/blog/formats.png" alt="Image Formats Comparison" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card2_title">JPEG, PNG, WebP ou AVIF: Qual o Melhor Formato de Imagem?</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card2_desc">Escolher a extensão correta para as suas fotografias pode ser confuso. A conversão de formato de imagem é o primeiro passo para um site profissional. O formato JPEG é clássico e excelente para fotografias...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">JPEG, PNG, WebP ou AVIF: Qual o Melhor Formato de Imagem?</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">Escolher a extensão correta para as suas fotografias pode ser confuso. A conversão de formato de imagem é o primeiro passo para um site profissional. O formato JPEG é clássico e excelente para fotografias...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
 
@@ -448,9 +429,9 @@
                             <img src="images/blog/seo-speed.png" alt="SEO Speed Optimization" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         </div>
                         <div class="p-6">
-                            <h3 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors" data-i18n="blog_card1_title">Como a Compressão de Imagens Melhora o SEO e a Velocidade do seu Site</h3>
-                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed" data-i18n="blog_card1_desc">O tempo de carregamento de uma página web é um fator crítico para o sucesso online. O Google utiliza os Core Web Vitals para classificar sites, e as imagens pesadas são o principal inimigo do desempenho...</p>
-                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span data-i18n="blog_read_more">Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
+                            <h2 class="text-xl font-bold text-brand-dark mb-3 leading-tight group-hover:text-brand-primary transition-colors">Como a Compressão de Imagens Melhora o SEO e a Velocidade do seu Site</h2>
+                            <p class="text-gray-500 text-sm line-clamp-3 leading-relaxed">O tempo de carregamento de uma página web é um fator crítico para o sucesso online. O Google utiliza os Core Web Vitals para classificar sites, e as imagens pesadas são o principal inimigo do desempenho...</p>
+                            <span class="inline-flex items-center mt-4 text-brand-primary font-semibold text-sm group-hover:translate-x-1 transition-transform"><span>Ler artigo completo</span> <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></span>
                         </div>
                     </a>
                 </div>
@@ -476,11 +457,11 @@
                 <i class="fa-solid fa-leaf text-brand-primary"></i> <span class="font-bold border-r border-gray-600 pr-2 pb-1">ImageOptiPro</span> <span>&copy; 2026</span>
             </div>
             <div class="flex gap-4 items-center flex-wrap justify-center">
-                <a href="index.html" class="hover:text-white transition" data-i18n="foot_tools">Ferramentas</a>
-                <a href="blog.html" class="hover:text-white transition font-bold text-white" data-i18n="foot_blog">Blog</a>
-                <a href="sobre.html" class="hover:text-white transition" data-i18n="foot_about">Sobre N&oacute;s</a>
-                <a href="contactos.html" class="hover:text-white transition" data-i18n="foot_contact">Contactos</a>
-                <a href="privacidade.html" class="text-brand-primary font-semibold hover:text-white transition underline underline-offset-4 decoration-brand-primary/50" data-i18n="nav_privacy">Pol&iacute;tica de Privacidade</a>
+                <a href="./" class="hover:text-white transition">Ferramentas</a>
+                <a href="blog.html" class="hover:text-white transition font-bold text-white">Blog</a>
+                <a href="sobre.html" class="hover:text-white transition">Sobre N&oacute;s</a>
+                <a href="contactos.html" class="hover:text-white transition">Contactos</a>
+                <a href="privacidade.html" class="text-brand-primary font-semibold hover:text-white transition underline underline-offset-4 decoration-brand-primary/50">Pol&iacute;tica de Privacidade</a>
             </div>
         </div>
     </footer>

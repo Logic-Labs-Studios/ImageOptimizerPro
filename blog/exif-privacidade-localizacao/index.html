@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="article-id" content="artigo-6">
-    <title>Blog | ImageOptimizerPro</title>
+    <title>Dados EXIF e GPS: O Risco de Partilhar Fotos sem Limpar Metadados | ImageOptimizerPro</title>
+    <meta name="description" content="Entenda os riscos dos dados EXIF e aprenda como apagar metadados de fotos para garantir a sua segurança e privacidade digital.">
     <!-- Preconnect & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="canonical" href="https://imageoptimizerpro.pt/blog/exif-privacidade-localizacao/">
-    <link rel='stylesheet' href='../../css/style.css'>
 </head>
 <body class="bg-gray-50 font-['Outfit']">
         <!-- Header (Dynamic) -->
@@ -26,35 +25,31 @@
             </a>
 
             <div class="hidden md:flex items-center gap-8">
-                <a href="../../" data-i18n="nav_home" class="text-gray-600 hover:text-emerald-600 font-medium transition-colors">In&iacute;cio</a>
-                <a href="../../blog" data-i18n="nav_blog" class="text-emerald-600 font-semibold">Blog</a>
-                <div class="flex items-center gap-2 bg-gray-50 p-1 rounded-lg border border-gray-100">
-                    <button onclick="setLanguage('pt')" id="lang-pt" class="lang-selector px-3 py-1 rounded-md text-sm font-medium transition-all">PT</button>
-                    <button onclick="setLanguage('en')" id="lang-en" class="lang-selector px-3 py-1 rounded-md text-sm font-medium transition-all">EN</button>
-                </div>
+                <a href="../../" class="text-gray-600 hover:text-emerald-600 font-medium transition-colors">In&iacute;cio</a>
+                <a href="../../blog.html" class="text-emerald-600 font-semibold">Blog</a>
             </div>
         </nav>
     </header>
-            
+
         <main class="pt-32 pb-20">
         <article class="container mx-auto px-4 max-w-4xl">
             <!-- Breadcrumbs -->
             <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8 overflow-x-auto whitespace-nowrap">
-                <a href="../../" data-i18n="nav_home" class="hover:text-emerald-600">In&iacute;cio</a>
+                <a href="../../" class="hover:text-emerald-600">In&iacute;cio</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <a href="../../blog" data-i18n="nav_blog" class="hover:text-emerald-600">Blog</a>
+                <a href="../../blog.html" class="hover:text-emerald-600">Blog</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <span data-i18n="blog_a6_title" class="text-gray-900 font-medium whitespace-normal">Como os dados EXIF podem comprometer a sua localização e privacidade online</span>
+                <span class="text-gray-900 font-medium whitespace-normal">Como os dados EXIF podem comprometer a sua localização e privacidade online</span>
             </nav>
 
             <!-- Article Header -->
             <header class="mb-12">
-                <h1 data-i18n="blog_a6_title" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">Como os dados EXIF podem comprometer a sua localização e privacidade online</h1>
-                
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">Como os dados EXIF podem comprometer a sua localização e privacidade online</h1>
+
                 <div class="flex items-center gap-6 text-gray-500 text-sm">
                     <span class="flex items-center gap-2"><i class="far fa-calendar"></i> 14 Abr, 2026</span>
-                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 5 min read</span>
-                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Editorial Team</span>
+                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 5 min de leitura</span>
+                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Equipa editorial</span>
                 </div>
             </header>
 
@@ -65,15 +60,15 @@
             </div>
 
             <!-- Content Area -->
-            <div id="article-content" data-i18n="blog_a6_body" class="prose prose-emerald lg:prose-xl max-w-none">
-                <h2 class="text-2xl font-bold text-gray-900 mb-4">A Pegada Digital Escondida nas Suas Fotos</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Cada vez que tira uma fotografia com o seu smartphone ou câmara digital, o dispositivo cria automaticamente um conjunto de <strong class="text-gray-800">metadados invisíveis chamados EXIF (Exchangeable Image File Format)</strong>. Estes dados ficam incorporados no interior do ficheiro da imagem e são completamente invisíveis a olho nu — mas qualquer pessoa que saiba onde procurar pode lê-los instantaneamente. O que parece ser uma simples fotografia de um produto à venda, pode ser também um mapa que aponta para a localização exata da sua casa.</p><h2 class="text-2xl font-bold text-gray-900 mb-4">O Risco Real: GPS, Identidade e Rastreamento</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">O dado mais perigoso contido nos metadados EXIF são as <strong class="text-gray-800">coordenadas GPS de latitude e longitude</strong>. Se a câmara ou o telemóvel tiver a localização ativada no momento da captura, a foto armazena o local exato — muitas vezes com precisão de metros —, incluindo rua, número e cidade. Ao publicar essa foto num fórum de vendas, num blogue ou numa plataforma que não efetue limpeza automática de metadados, está, na prática, a partilhar a sua morada com qualquer utilizador da internet.</p><p class="text-lg text-gray-700 leading-relaxed mb-6">Embora redes sociais como o Instagram removam estes dados na publicação, a maioria dos sites em WordPress, fóruns em PHP, plataformas de e-mail e sites corporativos mantêm os ficheiros intactos e com toda a informação visível.</p><h3 class="text-xl font-semibold text-gray-900 mb-3">O que os Dados EXIF Revelam Sobre Si</h3><ul class="list-disc list-inside text-lg text-gray-700 mb-6"><li class="mb-2"><strong>Coordenadas GPS precisas</strong> que podem localizar a sua casa, local de trabalho ou rotina diária.</li><li class="mb-2"><strong>Marca e modelo do dispositivo</strong> (incluindo número de série e versão de firmware), que pode ser usado para rastreamento.</li><li class="mb-2"><strong>Data e hora exata</strong> da captura, revelando os seus horários e padrões de comportamento.</li><li class="mb-2"><strong>Software de edição utilizado</strong> (Adobe, Windows, iOS), que pode expor detalhes do seu workflow profissional.</li><li class="mb-2"><strong>Definições técnicas</strong> como ISO, abertura e velocidade de obturador, que podem identificar equipamento fotográfico de valor.</li></ul><h2 class="text-2xl font-bold text-gray-900 mb-4">Como Limpar os Dados EXIF com Total Privacidade</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">A solução passa por remover estes metadados <strong class="text-gray-800">antes</strong> de partilhar qualquer imagem online. O módulo EXIF do <strong class="text-gray-800">ImageOptimizerPro</strong> foi construído com um princípio de privacidade absoluta: <strong class="text-gray-800">os seus ficheiros nunca saem do seu computador</strong>. Todo o processamento ocorre localmente no seu navegador, sem qualquer upload para servidores externos. Inspecione os dados presentes, selecione o que pretende eliminar, e descarregue uma fotografia completamente limpa — em segundos.</p>
+            <div id="article-content" class="prose prose-emerald lg:prose-xl max-w-none">
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">A Pegada Digital Escondida nas Suas Fotos</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Cada vez que tira uma fotografia com o seu smartphone ou câmara digital, o dispositivo cria automaticamente um conjunto de <strong class="text-gray-800">metadados invisíveis chamados EXIF (Exchangeable Image File Format)</strong>. Estes dados ficam incorporados no interior do ficheiro da imagem e são completamente invisíveis a olho nu — mas qualquer pessoa que saiba onde procurar pode lê-los instantaneamente. O que parece ser uma simples fotografia de um produto à venda, pode ser também um mapa que aponta para a localização exata da sua casa.</p><h2 class="text-2xl font-bold text-gray-900 mb-4">O Risco Real: GPS, Identidade e Rastreamento</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">O dado mais perigoso contido nos metadados EXIF são as <strong class="text-gray-800">coordenadas GPS de latitude e longitude</strong>. Se a câmara ou o telemóvel tiver a localização ativada no momento da captura, a foto armazena o local exato — muitas vezes com precisão de metros —, incluindo rua, número e cidade. Ao publicar essa foto num fórum de vendas, num blogue ou numa plataforma que não efetue limpeza automática de metadados, está, na prática, a partilhar a sua morada com qualquer utilizador da internet.</p><p class="text-lg text-gray-700 leading-relaxed mb-6">Embora redes sociais como o Instagram removam estes dados na publicação, a maioria dos sites em WordPress, fóruns em PHP, plataformas de e-mail e sites corporativos mantêm os ficheiros intactos e com toda a informação visível.</p><h2 class="text-xl font-semibold text-gray-900 mb-3">O que os Dados EXIF Revelam Sobre Si</h2><ul class="list-disc list-inside text-lg text-gray-700 mb-6"><li class="mb-2"><strong>Coordenadas GPS precisas</strong> que podem localizar a sua casa, local de trabalho ou rotina diária.</li><li class="mb-2"><strong>Marca e modelo do dispositivo</strong> (incluindo número de série e versão de firmware), que pode ser usado para rastreamento.</li><li class="mb-2"><strong>Data e hora exata</strong> da captura, revelando os seus horários e padrões de comportamento.</li><li class="mb-2"><strong>Software de edição utilizado</strong> (Adobe, Windows, iOS), que pode expor detalhes do seu workflow profissional.</li><li class="mb-2"><strong>Definições técnicas</strong> como ISO, abertura e velocidade de obturador, que podem identificar equipamento fotográfico de valor.</li></ul><h2 class="text-2xl font-bold text-gray-900 mb-4">Como Limpar os Dados EXIF com Total Privacidade</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">A solução passa por remover estes metadados <strong class="text-gray-800">antes</strong> de partilhar qualquer imagem online. O módulo EXIF do <strong class="text-gray-800">ImageOptimizerPro</strong> foi construído com um princípio de privacidade absoluta: <strong class="text-gray-800">os seus ficheiros nunca saem do seu computador</strong>. Todo o processamento ocorre localmente no seu navegador, sem qualquer upload para servidores externos. Inspecione os dados presentes, selecione o que pretende eliminar, e descarregue uma fotografia completamente limpa — em segundos.</p>
             </div>
 
             <!-- Share Box -->
             <div class="mt-20 p-8 md:p-12 bg-white border border-gray-100 rounded-[2rem] shadow-lg">
                 <div class="text-center mb-8">
-                    <h3 data-i18n="share_title" class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h3>
-                    <p data-i18n="share_subtitle" class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h2>
+                    <p class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-4" id="share-buttons">
                     <!-- Facebook -->
@@ -94,7 +89,7 @@
                     <!-- Copy Link -->
                     <button onclick="copyLink(this)" id="copy-link-btn" class="flex items-center gap-3 px-6 py-3 bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold rounded-xl hover:bg-emerald-100 active:scale-95 transition-all">
                         <i class="fas fa-link text-lg"></i>
-                        <span data-i18n="share_copy_link">Copiar link</span>
+                        <span>Copiar link</span>
                     </button>
                 </div>
             </div>
@@ -106,21 +101,13 @@
                     window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank');
                 }
                 function shareByEmail() {
-                    const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                    const body = (translations && translations[lang] && translations[lang]['share_email_body'])
-                        ? translations[lang]['share_email_body']
-                        : (lang === 'en' ? 'I found this article and thought you might like it:\n\n' : 'Encontrei este artigo e achei que podias gostar:\n\n');
+                    const body = 'Encontrei este artigo e achei que podias gostar:\n\n';
                     window.location.href = 'mailto:?subject=' + encodeURIComponent(document.title) + '&body=' + encodeURIComponent(body + window.location.href);
                 }
                 function copyLink(btn) {
                     navigator.clipboard.writeText(window.location.href).then(() => {
-                        const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                        const copiedText = (translations && translations[lang] && translations[lang]['share_copied'])
-                            ? translations[lang]['share_copied']
-                            : (lang === 'en' ? 'Copied!' : 'Copiado!');
-                        const copyText = (translations && translations[lang] && translations[lang]['share_copy_link'])
-                            ? translations[lang]['share_copy_link']
-                            : (lang === 'en' ? 'Copy link' : 'Copiar link');
+                        const copiedText = 'Copiado!';
+                        const copyText = 'Copiar link';
                         const span = btn.querySelector('span');
                         const icon = btn.querySelector('i');
                         span.textContent = copiedText;
@@ -137,22 +124,6 @@
                 }
             </script>
     </footer>
-
-        <!-- Scripts -->
-        <!-- Scripts -->
-    <script src="../../i18n.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Apply translations on load
-            if (typeof applyTranslations === 'function') {
-                // 1. Initialize translation
-                applyTranslations();
-                
-                // 2. Generate Schema.org structured data
-                updateBlogSchema('artigo-6');
-            }
-        });
-    </script>
 </body>
 </html>
 
