@@ -3,129 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>O que é Lazy Loading e Como Melhora o LCP do Core Web Vitals | ImageOptimizerPro</title>
-    <meta name="description" content="Aprenda a implementar Lazy Loading de imagens corretamente para acelerar o carregamento e subir no ranking do Google.">
-    <!-- Preconnect & Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="canonical" href="https://imageoptimizerpro.pt/blog/lazy-loading-imagens-velocidade-site/">
+    <meta name="robots" content="noindex, follow">
+    <title>Lazy loading e LCP — artigo movido | ImageOptimizerPro</title>
+    <meta name="description" content="Este artigo foi consolidado numa página atualizada do ImageOptimizerPro.">
+    <link rel="canonical" href="https://imageoptimizerpro.pt/blog/lazy-loading-imagens-lcp/">
+    <meta http-equiv="refresh" content="0; url=https://imageoptimizerpro.pt/blog/lazy-loading-imagens-lcp/">
+    <script>window.location.replace('https://imageoptimizerpro.pt/blog/lazy-loading-imagens-lcp/');</script>
 </head>
-<body class="bg-gray-50 font-['Outfit']">
-        <!-- Header (Dynamic) -->
-    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
-        <nav class="container mx-auto px-4 h-20 flex items-center justify-between">
-            <a href="../../" class="flex items-center gap-2 group">
-                <div class="w-10 h-10 bg-emerald-500 rounded-xl flex items-center justify-center group-hover:rotate-12 transition-transform shadow-lg shadow-emerald-200">
-                    <i class="fas fa-leaf text-white text-xl"></i>
-                </div>
-                <span class="text-xl font-bold text-gray-900 tracking-tight">ImageOptimizer<span class="text-emerald-500">Pro</span></span>
-            </a>
-
-            <div class="hidden md:flex items-center gap-8">
-                <a href="../../" class="text-gray-600 hover:text-emerald-600 font-medium transition-colors">In&iacute;cio</a>
-                <a href="../../blog.html" class="text-emerald-600 font-semibold">Blog</a>
-            </div>
-        </nav>
-    </header>
-
-        <main class="pt-32 pb-20">
-        <article class="container mx-auto px-4 max-w-4xl">
-            <!-- Breadcrumbs -->
-            <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8 overflow-x-auto whitespace-nowrap">
-                <a href="../../" class="hover:text-emerald-600">In&iacute;cio</a>
-                <i class="fas fa-chevron-right text-[10px]"></i>
-                <a href="../../blog.html" class="hover:text-emerald-600">Blog</a>
-                <i class="fas fa-chevron-right text-[10px]"></i>
-                <span class="text-gray-900 font-medium whitespace-normal">Lazy Loading: Como carregar imagens de forma inteligente para melhorar o LCP</span>
-            </nav>
-
-            <!-- Article Header -->
-            <header class="mb-12">
-                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">Lazy Loading: Como carregar imagens de forma inteligente para melhorar o LCP</h1>
-
-                <div class="flex items-center gap-6 text-gray-500 text-sm">
-                    <span class="flex items-center gap-2"><i class="far fa-calendar"></i> 14 Abr, 2026</span>
-                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 5 min de leitura</span>
-                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Equipa editorial</span>
-                </div>
-            </header>
-
-            <!-- Banner Image -->
-            <div class="rounded-3xl overflow-hidden shadow-2xl mb-12 aspect-[16/9] relative group">
-                <img src="../../images/blog/lazy-loading.png" alt="lazy-loading-imagens-velocidade-site" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
-            </div>
-
-            <!-- Content Area -->
-            <div id="article-content" class="prose prose-emerald lg:prose-xl max-w-none">
-                <h2 class="text-2xl font-bold text-gray-900 mb-4">A Técnica que Transforma Páginas Lentas em Páginas Rápidas</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Imagine um site de fotografia com 80 imagens de alta resolução numa única página. Sem qualquer otimização de carregamento, o browser tentaria descarregar todas as 80 imagens em simultâneo — a maioria das quais o utilizador jamais chegaria a ver porque abandonaria a página em 3 segundos. O <strong class="text-gray-800">Lazy Loading</strong> resolve este problema de forma elegante: adia o carregamento de imagens que estão fora do campo de visão (viewport) do utilizador até que ele efetivamente role até elas.</p><h2 class="text-2xl font-bold text-gray-900 mb-4">O Impacto Direto no LCP e nos Core Web Vitals</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">O <strong class="text-gray-800">Largest Contentful Paint (LCP)</strong> mede o tempo que o conteúdo principal da página demora a aparecer no ecrã. Para o Google, um LCP excelente é inferior a 2.5 segundos. Quando um browser tenta carregar dezenas de imagens fora do viewport em simultâneo com a hero image, está a competir pelos mesmos recursos de rede — penalizando exatamente aquela imagem que o algoritmo do Google está a medir.</p><p class="text-lg text-gray-700 leading-relaxed mb-6">Ao implementar Lazy Loading, a largura de banda disponível é concentrada nos recursos críticos acima do fold, permitindo que o LCP cumpra o limiar de excelência e que a pontuação no Google PageSpeed Insights suba consistentemente.</p><h2 class="text-xl font-semibold text-gray-900 mb-3">As 4 Regras de Implementação Correta</h2><ul class="list-disc list-inside text-lg text-gray-700 mb-6"><li class="mb-2"><strong>Nunca use lazy loading na Hero Image:</strong> A imagem principal da página — aquela que constitui o LCP — deve ter sempre <code>loading="eager"</code> (ou omitir o atributo) para carregar com a máxima prioridade.</li><li class="mb-2"><strong>Use <code>loading="lazy"</code> em imagens abaixo do fold:</strong> O HTML nativo suporta este atributo desde 2019 e funciona nativamente em Chrome, Firefox, Safari e Edge, sem qualquer JavaScript adicional.</li><li class="mb-2"><strong>Combine com <code>width</code> e <code>height</code> explícitos:</strong> Sem dimensões definidas, as imagens lazy ainda causam CLS (Cumulative Layout Shift) quando aparecem. Defina sempre estas propriedades para que o browser reserve o espaço correto desde o início.</li><li class="mb-2"><strong>Otimize antes de fazer lazy:</strong> O Lazy Loading atrasa o download, mas não reduz o peso do ficheiro. Uma imagem de 5MB com <code>loading="lazy"</code> continua a ser uma imagem de 5MB quando carregada. Use o <strong>Compressor do ImageOptimizerPro</strong> antes de qualquer upload.</li></ul><h2 class="text-2xl font-bold text-gray-900 mb-4">A Combinação Vencedora: Lazy Loading + Imagens Otimizadas</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">O Lazy Loading e a otimização de imagens não são alternativas — são complementos obrigatórios. Um site verdadeiramente rápido precisa de ambos: ficheiros leves criados com o <strong class="text-gray-800">Compressor e Conversor do ImageOptimizerPro</strong>, e uma estratégia inteligente de carregamento que priorize o conteúdo visível. Aplique esta combinação e verá a diferença imediatamente nos seus relatórios do PageSpeed Insights.</p>
-            </div>
-
-            <!-- Share Box -->
-            <div class="mt-20 p-8 md:p-12 bg-white border border-gray-100 rounded-[2rem] shadow-lg">
-                <div class="text-center mb-8">
-                    <h2 class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h2>
-                    <p class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
-                </div>
-                <div class="flex flex-wrap justify-center gap-4" id="share-buttons">
-                    <!-- Facebook -->
-                    <button onclick="shareOnFacebook()" class="flex items-center gap-3 px-6 py-3 bg-[#1877F2] text-white font-semibold rounded-xl hover:bg-[#1565D8] active:scale-95 transition-all shadow-md shadow-blue-200">
-                        <i class="fab fa-facebook-f text-lg"></i>
-                        <span>Facebook</span>
-                    </button>
-                    <!-- WhatsApp -->
-                    <button onclick="shareOnWhatsApp()" class="flex items-center gap-3 px-6 py-3 bg-[#25D366] text-white font-semibold rounded-xl hover:bg-[#1ebe5a] active:scale-95 transition-all shadow-md shadow-green-200">
-                        <i class="fab fa-whatsapp text-lg"></i>
-                        <span>WhatsApp</span>
-                    </button>
-                    <!-- Email -->
-                    <button onclick="shareByEmail()" class="flex items-center gap-3 px-6 py-3 bg-gray-700 text-white font-semibold rounded-xl hover:bg-gray-800 active:scale-95 transition-all shadow-md shadow-gray-200">
-                        <i class="fas fa-envelope text-lg"></i>
-                        <span>Email</span>
-                    </button>
-                    <!-- Copy Link -->
-                    <button onclick="copyLink(this)" id="copy-link-btn" class="flex items-center gap-3 px-6 py-3 bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold rounded-xl hover:bg-emerald-100 active:scale-95 transition-all">
-                        <i class="fas fa-link text-lg"></i>
-                        <span>Copiar link</span>
-                    </button>
-                </div>
-            </div>
-            <script>
-                function shareOnFacebook() {
-                    window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(window.location.href), '_blank', 'width=600,height=400');
-                }
-                function shareOnWhatsApp() {
-                    window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank');
-                }
-                function shareByEmail() {
-                    const body = 'Encontrei este artigo e achei que podias gostar:\n\n';
-                    window.location.href = 'mailto:?subject=' + encodeURIComponent(document.title) + '&body=' + encodeURIComponent(body + window.location.href);
-                }
-                function copyLink(btn) {
-                    navigator.clipboard.writeText(window.location.href).then(() => {
-                        const copiedText = 'Copiado!';
-                        const copyText = 'Copiar link';
-                        const span = btn.querySelector('span');
-                        const icon = btn.querySelector('i');
-                        span.textContent = copiedText;
-                        icon.className = 'fas fa-check text-lg';
-                        btn.classList.remove('bg-emerald-50', 'text-emerald-700', 'border-emerald-200');
-                        btn.classList.add('bg-emerald-500', 'text-white', 'border-emerald-500');
-                        setTimeout(() => {
-                            span.textContent = copyText;
-                            icon.className = 'fas fa-link text-lg';
-                            btn.classList.add('bg-emerald-50', 'text-emerald-700', 'border-emerald-200');
-                            btn.classList.remove('bg-emerald-500', 'text-white', 'border-emerald-500');
-                        }, 2000);
-                    });
-                }
-            </script>
-    </footer>
+<body>
+    <main>
+        <h1>Artigo movido</h1>
+        <p>Este conteúdo foi consolidado na página atualizada: <a href="https://imageoptimizerpro.pt/blog/lazy-loading-imagens-lcp/">Lazy loading e LCP</a>.</p>
+    </main>
 </body>
 </html>
-
-
-
