@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="article-id" content="artigo-15">
-    <title>Blog | ImageOptimizerPro</title>
+    <title>Como Otimizar Imagens para Core Web Vitals e Passar no Google PageSpeed | ImageOptimizerPro</title>
+    <meta name="description" content="LCP alto? Descubra como reduzir o tempo de carregamento de imagens pesadas para atingir o &#x27;verde&#x27; no Google PageSpeed Insights.">
     <!-- Preconnect & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,7 +12,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="canonical" href="https://imageoptimizerpro.pt/blog/otimizacao-imagens-core-web-vitals/">
-    <link rel='stylesheet' href='../../css/style.css'>
 </head>
 <body class="bg-gray-50 font-['Outfit']">
         <!-- Header (Dynamic) -->
@@ -26,35 +25,31 @@
             </a>
 
             <div class="hidden md:flex items-center gap-8">
-                <a href="../../" data-i18n="nav_home" class="text-gray-600 hover:text-emerald-600 font-medium transition-colors">In&iacute;cio</a>
-                <a href="../../blog" data-i18n="nav_blog" class="text-emerald-600 font-semibold">Blog</a>
-                <div class="flex items-center gap-2 bg-gray-50 p-1 rounded-lg border border-gray-100">
-                    <button onclick="setLanguage('pt')" id="lang-pt" class="lang-selector px-3 py-1 rounded-md text-sm font-medium transition-all">PT</button>
-                    <button onclick="setLanguage('en')" id="lang-en" class="lang-selector px-3 py-1 rounded-md text-sm font-medium transition-all">EN</button>
-                </div>
+                <a href="../../" class="text-gray-600 hover:text-emerald-600 font-medium transition-colors">In&iacute;cio</a>
+                <a href="../../blog.html" class="text-emerald-600 font-semibold">Blog</a>
             </div>
         </nav>
     </header>
-            
+
         <main class="pt-32 pb-20">
         <article class="container mx-auto px-4 max-w-4xl">
             <!-- Breadcrumbs -->
             <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8 overflow-x-auto whitespace-nowrap">
-                <a href="../../" data-i18n="nav_home" class="hover:text-emerald-600">In&iacute;cio</a>
+                <a href="../../" class="hover:text-emerald-600">In&iacute;cio</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <a href="../../blog" data-i18n="nav_blog" class="hover:text-emerald-600">Blog</a>
+                <a href="../../blog.html" class="hover:text-emerald-600">Blog</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <span data-i18n="blog_a15_title" class="text-gray-900 font-medium whitespace-normal">Core Web Vitals e PageSpeed: Como dominar a métrica LCP otimizando imagens</span>
+                <span class="text-gray-900 font-medium whitespace-normal">Core Web Vitals e PageSpeed: Como dominar a métrica LCP otimizando imagens</span>
             </nav>
 
             <!-- Article Header -->
             <header class="mb-12">
-                <h1 data-i18n="blog_a15_title" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">Core Web Vitals e PageSpeed: Como dominar a métrica LCP otimizando imagens</h1>
-                
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">Core Web Vitals e PageSpeed: Como dominar a métrica LCP otimizando imagens</h1>
+
                 <div class="flex items-center gap-6 text-gray-500 text-sm">
                     <span class="flex items-center gap-2"><i class="far fa-calendar"></i> 14 Abr, 2026</span>
-                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 5 min read</span>
-                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Editorial Team</span>
+                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 5 min de leitura</span>
+                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Equipa editorial</span>
                 </div>
             </header>
 
@@ -65,15 +60,15 @@
             </div>
 
             <!-- Content Area -->
-            <div id="article-content" data-i18n="blog_a15_body" class="prose prose-emerald lg:prose-xl max-w-none">
+            <div id="article-content" class="prose prose-emerald lg:prose-xl max-w-none">
                 <h2 class="text-2xl font-bold text-gray-900 mb-4">O Desafio LCP: A Métrica que Dita o Seu Ranking no Google</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Quando alguém pesquisa no Google e clica no seu site, o algoritmo já tomou nota de quão rápido a sua página carrega. O <strong class="text-gray-800">Largest Contentful Paint (LCP)</strong> — a métrica que mede o tempo até ao maior elemento visível aparecer no ecrã — é um dos fatores de ranking mais diretos dos Core Web Vitals. Sites com LCP superior a 4 segundos são empurrados para baixo nos resultados. Sites com LCP inferior a 2.5 segundos recebem diretamente um sinal positivo do algoritmo.</p><p class="text-lg text-gray-700 leading-relaxed mb-6">Em 9 em cada 10 casos, o elemento que determina o LCP é uma imagem — a hero image, o banner de destaque, ou a foto de capa do artigo. E em 9 em cada 10 casos de LCP lento, a causa é simples: <strong class="text-gray-800">a imagem é demasiado pesada para a ligação do utilizador</strong>.</p><h2 class="text-2xl font-bold text-gray-900 mb-4">As 4 Causas de um LCP Lento e Como Resolver Cada Uma</h2><ul class="list-disc list-inside text-lg text-gray-700 mb-6"><li class="mb-2"><strong>Formato desatualizado (JPEG ou PNG):</strong> Um ficheiro JPEG de 500KB pode ser convertido para WebP com menos de 200KB sem perda visual percetível. Use o <strong>Conversor do ImageOptimizerPro</strong> para esta conversão em segundos.</li><li class="mb-2"><strong>Compressão insuficiente:</strong> Fotografias tiradas com smartphone moderno chegam frequentemente a 8MB. O <strong>Compressor do ImageOptimizerPro</strong> reduz este valor para menos de 500KB mantendo a qualidade visual que os utilizadores esperam.</li><li class="mb-2"><strong>Dimensões excessivas:</strong> Servir uma imagem de 4000×3000px quando o ecrã máximo do utilizador é 1440px de largura é um desperdício puro. Redimensione para o tamanho exato com o <strong>Redimensionador do ImageOptimizerPro</strong>.</li><li class="mb-2"><strong>Ausência de fetchpriority:</strong> Adicione o atributo <code>fetchpriority="high"</code> à tag <code>&lt;img&gt;</code> da hero image para informar o browser de que deve priorizá-la acima de qualquer outro recurso.</li></ul><h2 class="text-2xl font-bold text-gray-900 mb-4">Plano de Ação: Do PageSpeed Amarelo ao Verde</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Execute este processo em cada página estratégica do seu site: (1) analise no Google PageSpeed Insights qual elemento é o LCP da página, (2) comprima e converta essa imagem para WebP com o <strong class="text-gray-800">ImageOptimizerPro</strong>, (3) volte a analisar. Na maioria dos casos, verá a pontuação do PageSpeed subir 15 a 30 pontos numa única iteração — sem alterar uma linha de código do site.</p>
             </div>
 
             <!-- Share Box -->
             <div class="mt-20 p-8 md:p-12 bg-white border border-gray-100 rounded-[2rem] shadow-lg">
                 <div class="text-center mb-8">
-                    <h3 data-i18n="share_title" class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h3>
-                    <p data-i18n="share_subtitle" class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h2>
+                    <p class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-4" id="share-buttons">
                     <!-- Facebook -->
@@ -94,7 +89,7 @@
                     <!-- Copy Link -->
                     <button onclick="copyLink(this)" id="copy-link-btn" class="flex items-center gap-3 px-6 py-3 bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold rounded-xl hover:bg-emerald-100 active:scale-95 transition-all">
                         <i class="fas fa-link text-lg"></i>
-                        <span data-i18n="share_copy_link">Copiar link</span>
+                        <span>Copiar link</span>
                     </button>
                 </div>
             </div>
@@ -106,21 +101,13 @@
                     window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank');
                 }
                 function shareByEmail() {
-                    const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                    const body = (translations && translations[lang] && translations[lang]['share_email_body'])
-                        ? translations[lang]['share_email_body']
-                        : (lang === 'en' ? 'I found this article and thought you might like it:\n\n' : 'Encontrei este artigo e achei que podias gostar:\n\n');
+                    const body = 'Encontrei este artigo e achei que podias gostar:\n\n';
                     window.location.href = 'mailto:?subject=' + encodeURIComponent(document.title) + '&body=' + encodeURIComponent(body + window.location.href);
                 }
                 function copyLink(btn) {
                     navigator.clipboard.writeText(window.location.href).then(() => {
-                        const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                        const copiedText = (translations && translations[lang] && translations[lang]['share_copied'])
-                            ? translations[lang]['share_copied']
-                            : (lang === 'en' ? 'Copied!' : 'Copiado!');
-                        const copyText = (translations && translations[lang] && translations[lang]['share_copy_link'])
-                            ? translations[lang]['share_copy_link']
-                            : (lang === 'en' ? 'Copy link' : 'Copiar link');
+                        const copiedText = 'Copiado!';
+                        const copyText = 'Copiar link';
                         const span = btn.querySelector('span');
                         const icon = btn.querySelector('i');
                         span.textContent = copiedText;
@@ -137,22 +124,6 @@
                 }
             </script>
     </footer>
-
-        <!-- Scripts -->
-        <!-- Scripts -->
-    <script src="../../i18n.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Apply translations on load
-            if (typeof applyTranslations === 'function') {
-                // 1. Initialize translation
-                applyTranslations();
-                
-                // 2. Generate Schema.org structured data
-                updateBlogSchema('artigo-15');
-            }
-        });
-    </script>
 </body>
 </html>
 

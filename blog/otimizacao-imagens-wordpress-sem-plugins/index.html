@@ -1,22 +1,19 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Otimização de Imagens no WordPress Sem Plugins (Código Puro) | ImageOptimizerPro</title>
-    <meta name="description" content="Aprenda a otimizar imagens no WordPress nativamente, sem depender de plugins pesados que atrasam o seu site. Guia avançado de functions.php e WebP.">
-    
+    <title>Como Otimizar Imagens no WordPress Sem Plugins (Código Puro) | ImageOptimizerPro</title>
+    <meta name="description" content="Aprenda a otimizar imagens de forma nativa no WordPress sem depender de plugins pesados.">
+
     <!-- Canonical Tag -->
     <link rel="canonical" href="https://imageoptimizerpro.pt/blog/otimizacao-imagens-wordpress-sem-plugins/">
-    
-    <!-- Article ID for i18n -->
-    <meta name="article-id" content="artigo-33">
-    
+
     <!-- Preconnect & Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- CSS & Icons -->
     <script src="https://cdn.tailwindcss.com/3.4.3"></script>
     <script>
@@ -40,7 +37,6 @@
         }
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="../../css/style.css">
 </head>
 <body class="bg-gray-50 font-outfit">
 
@@ -55,12 +51,8 @@
             </a>
 
             <div class="hidden md:flex items-center gap-8">
-                <a href="../../" data-i18n="nav_home" class="text-gray-600 hover:text-brand-primary font-medium transition-colors">Início</a>
-                <a href="../../blog" data-i18n="nav_blog" class="text-brand-primary font-semibold">Blog</a>
-                <div class="flex items-center gap-2 bg-gray-50 p-1 rounded-lg border border-gray-100">
-                    <button onclick="setLanguage('pt')" id="lang-pt" class="px-3 py-1 rounded-md text-sm font-medium transition-all">PT</button>
-                    <button onclick="setLanguage('en')" id="lang-en" class="px-3 py-1 rounded-md text-sm font-medium transition-all">EN</button>
-                </div>
+                <a href="../../" class="text-gray-600 hover:text-brand-primary font-medium transition-colors">Início</a>
+                <a href="../../blog.html" class="text-brand-primary font-semibold">Blog</a>
             </div>
         </nav>
     </header>
@@ -69,23 +61,23 @@
         <article class="container mx-auto px-4 max-w-4xl">
             <!-- Breadcrumbs -->
             <nav class="flex items-center gap-2 text-sm text-gray-500 mb-8 overflow-x-auto whitespace-nowrap">
-                <a href="../../" data-i18n="nav_home" class="hover:text-emerald-600">Início</a>
+                <a href="../../" class="hover:text-emerald-600">Início</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <a href="../../blog" data-i18n="nav_blog" class="hover:text-emerald-600">Blog</a>
+                <a href="../../blog.html" class="hover:text-emerald-600">Blog</a>
                 <i class="fas fa-chevron-right text-[10px]"></i>
-                <span data-i18n="blog_a33_title" class="text-gray-900 font-medium whitespace-normal">Como Otimizar Imagens no WordPress Sem Plugins (Código Puro)</span>
+                <span class="text-gray-900 font-medium whitespace-normal">Como Otimizar Imagens no WordPress Sem Plugins (Código Puro)</span>
             </nav>
 
             <!-- Article Header -->
             <header class="mb-12">
-                <h1 data-i18n="blog_a33_title" class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
                     Como Otimizar Imagens no WordPress Sem Plugins (Código Puro)
                 </h1>
-                
+
                 <div class="flex items-center gap-6 text-gray-500 text-sm">
                     <span class="flex items-center gap-2"><i class="far fa-calendar"></i> 03 Mai, 2026</span>
-                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 8 min read</span>
-                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Editorial Team</span>
+                    <span class="flex items-center gap-2"><i class="far fa-clock"></i> 8 min de leitura</span>
+                    <span class="flex items-center gap-2"><i class="far fa-user"></i> Equipa editorial</span>
                 </div>
             </header>
 
@@ -96,12 +88,12 @@
                 </div>
                 <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
                     <div class="text-center md:text-left">
-                        <h2 data-i18n="blog_a33_cta_title" class="text-2xl font-bold text-white mb-2 leading-tight">Otimize as suas imagens antes de as carregar no WordPress!</h2>
-                        <p data-i18n="blog_a33_cta_desc" class="text-emerald-50 opacity-90 text-lg">Use a nossa ferramenta gratuita para reduzir o peso em 80% sem perder qualidade. Ideal para WebP e AVIF.</p>
+                        <h2 class="text-2xl font-bold text-white mb-2 leading-tight">Otimize as suas imagens antes de as carregar no WordPress!</h2>
+                        <p class="text-emerald-50 opacity-90 text-lg">Use a nossa ferramenta gratuita para reduzir o peso das imagens com perda mínima de qualidade. Ideal para WebP e AVIF.</p>
                     </div>
                     <a href="../../" class="bg-white text-emerald-600 px-8 py-4 rounded-2xl font-bold text-lg hover:bg-emerald-50 active:scale-95 transition-all shadow-lg flex items-center gap-3">
                         <i class="fas fa-bolt"></i>
-                        <span data-i18n="tool_compress_now">Comprimir agora</span>
+                        <span>Comprimir agora</span>
                     </a>
                 </div>
             </div>
@@ -113,15 +105,29 @@
             </div>
 
             <!-- Content Area -->
-            <div id="article-content" data-i18n="blog_a33_body" class="prose prose-emerald lg:prose-xl max-w-none">
-                <!-- Content will be injected by i18n.js -->
-            </div>
+            <div id="article-content" class="prose prose-emerald lg:prose-xl max-w-none"><h2 class="text-2xl font-bold text-gray-900 mb-4">Por Que Evitar Plugins de Otimização no WordPress?</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Os plugins de otimização de imagens (como Smush, Imagify ou ShortPixel) são populares, mas frequentemente adicionam bloatware à sua base de dados, injetam CSS/JS desnecessário no frontend e cobram mensalidades por algo que pode fazer de graça. Além disso, processar imagens no seu próprio servidor partilhado consome CPU e memória preciosas, o que muitas vezes abranda o site enquanto navega durante o processo.</p><h2 class="text-2xl font-bold text-gray-900 mb-4">O Fluxo de Trabalho Ideal (Sem Plugins)</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">A forma mais eficiente de garantir a máxima performance é um fluxo de trabalho em duas fases: <strong>Otimização Local</strong> (antes do upload) e <strong>Apresentação Nativa</strong> (usando o <em>core</em> do WordPress).</p><h2 class="text-xl font-semibold text-gray-900 mb-3">Passo 1: Otimização Pré-Upload com WebP ou AVIF</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Antes mesmo de abrir o painel do WordPress, use uma ferramenta como o <strong>ImageOptimizerPro</strong> para converter em massa as suas fotos para WebP ou AVIF. Estes formatos modernos reduzem o tamanho em até 80% em comparação com o velho JPEG. Ao fazer upload de ficheiros que já pesam 50KB em vez de 500KB, não precisa de nenhum plugin para fazer o trabalho pesado por si.</p><h2 class="text-xl font-semibold text-gray-900 mb-3">Passo 2: Ativar Suporte Nativo a WebP no functions.php</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">O WordPress suporta WebP desde a versão 5.8, mas se tiver problemas de qualidade ou quiser garantir que o WordPress gera miniaturas corretamente, pode adicionar o seguinte código ao ficheiro <code>functions.php</code> do seu tema (ou tema filho):</p><pre class="bg-gray-800 text-green-400 p-4 rounded-xl overflow-x-auto text-sm mb-6"><code>// Melhorar a qualidade de compressão do WordPress
+add_filter( 'jpeg_quality', function( $arg ){ return 85; } );
+add_filter( 'wp_editor_set_quality', function( $arg ){ return 85; } );
+
+// Forçar o uso de ImageMagick se disponível
+add_filter( 'wp_image_editors', function( $editors ) {
+    return array( 'WP_Image_Editor_Imagick', 'WP_Image_Editor_GD' );
+} );</code></pre><h2 class="text-xl font-semibold text-gray-900 mb-3">Passo 3: Lazy Loading Nativo</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Desde a versão 5.5, o WordPress adiciona automaticamente o atributo <code>loading="lazy"</code> a todas as imagens de conteúdo. No entanto, é crucial garantir que a imagem principal do topo (o LCP - Largest Contentful Paint) <strong>não</strong> tenha lazy loading, caso contrário será penalizado pelo Google. Pode desativar o lazy loading na primeira imagem do artigo assim:</p><pre class="bg-gray-800 text-green-400 p-4 rounded-xl overflow-x-auto text-sm mb-6"><code>add_filter( 'wp_get_attachment_image_attributes', 'remove_lazy_load_first_image', 10, 3 );
+function remove_lazy_load_first_image( $attr, $attachment, $size ) {
+    static $image_count = 0;
+    $image_count++;
+    if ( $image_count === 1 ) {
+        unset( $attr['loading'] );
+        $attr['fetchpriority'] = 'high'; // Bónus SEO para LCP
+    }
+    return $attr;
+}</code></pre><h2 class="text-2xl font-bold text-gray-900 mb-4">Conclusão</h2><p class="text-lg text-gray-700 leading-relaxed mb-6">Desinstalar plugins pesados e adotar a otimização de imagens antes do upload é o caminho para um WordPress extremamente rápido. Crie o hábito de arrastar as suas imagens para o ImageOptimizerPro primeiro e veja a sua pontuação de Core Web Vitals subir para 100% no Google PageSpeed Insights.</p></div>
 
             <!-- Share Box -->
             <div class="mt-20 p-8 md:p-12 bg-white border border-gray-100 rounded-[2rem] shadow-lg">
                 <div class="text-center mb-8">
-                    <h3 data-i18n="share_title" class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h3>
-                    <p data-i18n="share_subtitle" class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
+                    <h2 class="text-2xl font-bold text-gray-900 mb-2">Partilha este artigo</h2>
+                    <p class="text-gray-500">Ajuda outros a descobrir como otimizar as suas imagens</p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-4" id="share-buttons">
                     <!-- Facebook -->
@@ -142,7 +148,7 @@
                     <!-- Copy Link -->
                     <button onclick="copyLink(this)" id="copy-link-btn" class="flex items-center gap-3 px-6 py-3 bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold rounded-xl hover:bg-emerald-100 active:scale-95 transition-all">
                         <i class="fas fa-link text-lg"></i>
-                        <span data-i18n="share_copy_link">Copiar link</span>
+                        <span>Copiar link</span>
                     </button>
                 </div>
             </div>
@@ -154,21 +160,13 @@
                     window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank');
                 }
                 function shareByEmail() {
-                    const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                    const body = (translations && translations[lang] && translations[lang]['share_email_body'])
-                        ? translations[lang]['share_email_body']
-                        : (lang === 'en' ? 'I found this article and thought you might like it:\n\n' : 'Encontrei este artigo e achei que podias gostar:\n\n');
+                    const body = 'Encontrei este artigo e achei que podias gostar:\n\n';
                     window.location.href = 'mailto:?subject=' + encodeURIComponent(document.title) + '&body=' + encodeURIComponent(body + window.location.href);
                 }
                 function copyLink(btn) {
                     navigator.clipboard.writeText(window.location.href).then(() => {
-                        const lang = (typeof currentLang !== 'undefined') ? currentLang : 'pt';
-                        const copiedText = (translations && translations[lang] && translations[lang]['share_copied'])
-                            ? translations[lang]['share_copied']
-                            : (lang === 'en' ? 'Copied!' : 'Copiado!');
-                        const copyText = (translations && translations[lang] && translations[lang]['share_copy_link'])
-                            ? translations[lang]['share_copy_link']
-                            : (lang === 'en' ? 'Copy link' : 'Copiar link');
+                        const copiedText = 'Copiado!';
+                        const copyText = 'Copiar link';
                         const span = btn.querySelector('span');
                         const icon = btn.querySelector('i');
                         span.textContent = copiedText;
@@ -188,20 +186,5 @@
     </main>
 
     <!-- Scripts -->
-    <script src="../../i18n.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Apply translations on load
-            if (typeof applyTranslations === 'function') {
-                // 1. Initialize translation
-                applyTranslations();
-                
-                // 2. Generate Schema.org structured data
-                if (typeof updateBlogSchema === 'function') {
-                    updateBlogSchema('artigo-33');
-                }
-            }
-        });
-    </script>
 </body>
 </html>

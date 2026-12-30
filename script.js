@@ -128,60 +128,24 @@ document.addEventListener('DOMContentLoaded', () => {
         procTip.textContent = tips[Math.floor(Math.random() * tips.length)];
         procMsg.textContent = 'A analisar a estrutura da imagem...';
 
-        // Timer e Lógica de Progresso (Trancado em 5 segundos = 5000ms)
-        const totalDuration = 5000;
-        const intervalMs = 50; 
-        const steps = totalDuration / intervalMs;
-        let currentStep = 0;
-
-        // Inicia a compressão nos bastidores MAS a UI demora sempre 5s
-        let compressionPromise = performCompression();
-        
-        const progressInterval = setInterval(() => {
-            currentStep++;
-            let progress = Math.min((currentStep / steps) * 100, 99); // Vai até 99% fluidamente
-            let currentTimeMs = currentStep * intervalMs;
-            
-            progressBarFill.style.width = `${progress}%`;
-            progressText.textContent = `${Math.floor(progress)}%`;
-
-            // Mudança de Textos nos tempos especificados
-            if (currentTimeMs === 1500) {
-                procMsg.style.opacity = 0;
-                setTimeout(() => {
-                    procMsg.textContent = 'A otimizar camadas e metadados...';
-                    procMsg.style.opacity = 1;
-                }, 300);
-            } else if (currentTimeMs === 3500) {
-                procMsg.style.opacity = 0;
-                setTimeout(() => {
-                    procMsg.textContent = 'A finalizar compressão sem perda de qualidade...';
-                    procMsg.style.opacity = 1;
-                }, 300);
-            }
-
-            // Aos 5 segundos (5000ms), termina a animação e aguarda compressão caso ainda não tenha acabado
-            if (currentStep >= steps) {
-                clearInterval(progressInterval);
-                finishProcessingFlow(compressionPromise);
-            }
-        }, intervalMs);
+        // A compressão termina quando o trabalho real termina; sem atraso artificial.
+        progressBarFill.style.width = '50%';
+        progressText.textContent = '50%';
+        procMsg.textContent = 'A otimizar a imagem...';
+        finishProcessingFlow(performCompression());
     }
     
     async function finishProcessingFlow(compressionPromise) {
         try {
-            await compressionPromise; // Garantir que a compressão (nos bastidores) já acabou mesmo (normalmente demora menos de 5s)
+            await compressionPromise;
             
             progressBarFill.style.width = '100%';
             progressText.textContent = '100%';
             
-            // Pequeno atraso para a pessoa ver os 100%
-            setTimeout(() => {
-                processingSection.classList.add('hidden');
-                processingSection.classList.remove('flex');
-                resultSection.classList.remove('hidden');
-                resultSection.classList.add('flex');
-            }, 400);
+            processingSection.classList.add('hidden');
+            processingSection.classList.remove('flex');
+            resultSection.classList.remove('hidden');
+            resultSection.classList.add('flex');
 
         } catch (error) {
             console.error(error);
